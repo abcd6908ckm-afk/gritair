@@ -2,7 +2,7 @@
 function route(){
   const h=location.hash.slice(1)||'/';const [path,q]=h.split('?');const p=path.split('/').filter(Boolean);const k=p[0]||'';
   if(k==='book'&&!p[1]){WT='book';location.replace('#/');setTimeout(()=>{const c=$('#bwc');c&&c.scrollIntoView({behavior:'smooth',block:'center'})},250);return}
-  D=store.get('draft',null);if(window.__wl){window.__wl.release().catch(()=>{});window.__wl=null}clearTimeout(heroT);clearInterval(typeof fidsT!=='undefined'?fidsT:0);clearInterval(typeof fiaT!=='undefined'?fiaT:0);document.body.classList.remove('fids-on');
+  D=store.get('draft',null);if(window.__wl){window.__wl.release().catch(()=>{});window.__wl=null}clearTimeout(heroT);clearInterval(typeof fidsT!=='undefined'?fidsT:0);clearInterval(typeof fiaT!=='undefined'?fiaT:0);clearInterval(typeof ifeT!=='undefined'?ifeT:0);if(typeof ifeS!=='undefined'&&ifeS&&ifeS.play){ifeSave();ifeS.play=null}document.body.classList.remove('fids-on');
   if(k===''&&q){const t=new URLSearchParams(q).get('trip');if(['rt','ow','mc'].includes(t)){S.trip=t;norm();WT='book';setTimeout(()=>{const c=$('#bwc');c&&c.scrollIntoView({behavior:'smooth',block:'center'})},300)}else if(t)history.replaceState(null,'','#/')}
   const R={
    '':[renderHome,bindHome],
@@ -14,7 +14,7 @@ function route(){
    notice:[()=>vNotice(p[1],q),()=>{const n=$('#nq');n&&(n.oninput=()=>$$('#nl .nrow').forEach(a=>a.style.display=a.dataset.t.includes(n.value.trim())?'':'none'))}],
    events:[()=>vEvents(q),()=>{}],event:[()=>vEvent(p[1]),()=>bEvent(p[1])],
    info:[()=>vInfo(p[1]),()=>bInfo(p[1])],faq:[()=>vFaq(q),bFaq],support:[()=>vForm(p[1]),()=>bForm(p[1])],sitemap:[vSitemap,()=>{}],shop:[vShop,bShop],magazine:[()=>vMagazine(q),bMagazine],
-   fids:[()=>vFids(q),bFids],fia:[()=>vFia(q),bFia],...(typeof XR==='function'?XR(p,q):{}),
+   fids:[()=>vFids(q),bFids],fia:[()=>vFia(q),bFia],ife:[()=>vIfe(q),()=>bIfe(q)],...(typeof XR==='function'?XR(p,q):{}),
    login:[vLogin,bLogin],signup:[vSignup,bSignup],my:[()=>vMy(p[1]),()=>bMy(p[1])],
   };
   const [v,b]=R[k]||[redirectHome,()=>{}];

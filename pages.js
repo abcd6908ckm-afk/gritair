@@ -124,7 +124,7 @@ const DPLUS=[
  ...[['이와주',2024],['할렘 아이스',2024],['비틀즈 앤솔로지',2025]].map(([t,y])=>({t,y,c:'기타'})),
 ];
 const DCOL={마블:'#7A1F2B',스타워즈:'#1E2B5E',디즈니:'#1F4FA8','픽사':'#2E6B3A','내셔널 지오그래픽':'#8A6A10',기타:'#4B3A6B'};
-INFO.ife=['서비스','기내 엔터테인먼트','전 좌석 13인치 터치스크린에서 디즈니+ 오리지널 시리즈를 무료로',()=>`
+INFO.ife=['서비스','기내 엔터테인먼트','전 좌석 13인치 터치스크린에서 디즈니+ 오리지널 시리즈를 무료로',()=>`<a class="btn dark" href="#/ife" style="margin-bottom:24px">좌석 모니터 화면 열기</a>
  <img class="hero-im wide" src="img/kv_disney.jpg" alt="좌석 모니터의 디즈니+ 화면">
  <dl class="pl"><dt>디즈니+ 시리즈</dt><dd>마블, 스타워즈, 디즈니, 픽사, 내셔널 지오그래픽 오리지널 시리즈 ${DPLUS.length}편</dd><dt>좌석 모니터</dt><dd>전 좌석 13인치 FULL HD 터치스크린, 블루투스 헤드폰 연결</dd><dt>개인 기기</dt><dd>스타링크 와이파이로 디즈니+ 앱 시청 (디즈니+ 계정 필요)</dd><dt>에어쇼</dt><dd>실시간 비행 지도, 도착 예정 시각, 고도·속도</dd></dl>
  <h2>이번 달 디즈니+ 시리즈</h2><div class="dp-f"><div class="chips" id="dpC">${['전체',...Object.keys(DCOL)].map((c,i)=>`<button class="${i?'':'on'}" data-c="${c}">${c}</button>`).join('')}</div><label class="search-in" style="height:40px;max-width:260px">${I('search','sm')}<input id="dpQ" placeholder="작품 검색" aria-label="작품 검색"></label></div>
@@ -145,7 +145,7 @@ function XR(p,q){return{
  terms:[()=>vTerms(p[1]),()=>{}],cs:[vCs,()=>{$('#csChat').onclick=()=>typeof openChat==='function'&&openChat()}],cert:[()=>vCert(q),bCert],lost:[vLost,bLost]}}
 
 /* ---------- footer ---------- */
-footerHTML=()=>`<footer><div class="wrap"><div class="top">${[['회사',[['회사 소개','#/company'],['항공기 소개','#/fleet'],['채용','#/careers'],['투자 정보','#/ir'],['제휴 문의','#/partner']]],['예약',[['항공권 예매','#/book'],['예약 조회','#/manage'],['운임 안내','#/info/fares'],['단체 예약','#/support/group'],['프로모션','#/events']]],['서비스',[['그릿 프리미엄','#/info/premium'],['그릿 라이트','#/info/lite'],['수하물','#/info/baggage'],['스타링크 와이파이','#/info/wifi'],['기내 엔터테인먼트','#/info/ife'],['기내판매 매거진','#/magazine']]],['고객지원',[['고객센터','#/cs'],['자주 묻는 질문','#/faq'],['기내 분실물 센터','#/lost'],['운항정보 확인서','#/cert'],['카운터 안내 화면(FIA)','#/fia'],['사이트맵','#/sitemap']]],['약관',SUBNAV.약관.map(([u,n])=>[n,u])]].map(([h,ls])=>`<div><h5>${h}</h5>${ls.map(([t,u])=>`<a href="${u}">${t}</a>`).join('')}</div>`).join('')}</div>
+footerHTML=()=>`<footer><div class="wrap"><div class="top">${[['회사',[['회사 소개','#/company'],['항공기 소개','#/fleet'],['채용','#/careers'],['투자 정보','#/ir'],['제휴 문의','#/partner']]],['예약',[['항공권 예매','#/book'],['예약 조회','#/manage'],['운임 안내','#/info/fares'],['단체 예약','#/support/group'],['프로모션','#/events']]],['서비스',[['그릿 프리미엄','#/info/premium'],['그릿 라이트','#/info/lite'],['수하물','#/info/baggage'],['스타링크 와이파이','#/info/wifi'],['좌석 모니터 화면','#/ife'],['기내 엔터테인먼트','#/info/ife'],['기내판매 매거진','#/magazine']]],['고객지원',[['고객센터','#/cs'],['자주 묻는 질문','#/faq'],['기내 분실물 센터','#/lost'],['운항정보 확인서','#/cert'],['카운터 안내 화면(FIA)','#/fia'],['사이트맵','#/sitemap']]],['약관',SUBNAV.약관.map(([u,n])=>[n,u])]].map(([h,ls])=>`<div><h5>${h}</h5>${ls.map(([t,u])=>`<a href="${u}">${t}</a>`).join('')}</div>`).join('')}</div>
 <div class="bt"><div>${WORD()}<p style="margin-top:12px">(주)그릿에어 · 대표이사 (시연용) · 사업자등록번호 000-00-00000 (시연용)<br>도산특별시 공항로 1 도산국제공항 제1터미널 오피스동 7층<br>고객센터 1688-0108 (국내) · +82-2-1688-0108 (해외) · 매일 08:00~20:00</p></div><p>© GRIT AIR. All Rights Reserved.<br><span class="tiny">브랜드 시연용 사이트입니다. 예약·결제는 실제로 이뤄지지 않으며, 입력한 정보는 이 브라우저에만 저장됩니다.</span></p></div></div></footer>`;
 NAV[3][2][0][1].push(['카운터 안내 화면(FIA)','#/fia'],['출발 안내판(FIDS)','#/fids']);
 NAV[5][2][2][1].splice(1,1,['약관 및 정책','#/terms/carriage']);

@@ -1337,3 +1337,172 @@ body:has(.magv) #bnav{display:none}
 #addSeg{height:80px;border-color:var(--line);color:var(--ink-2)}
 @media (max-width:860px){#addSeg{height:48px}}
 .colh .rn{width:22px}
+
+/* ===== IFE seatback system ===== */
+.ife{--ib:#0A1426;--ib2:#111E36;--ib3:#1A2946;--il:rgba(255,255,255,.08);--it:#F3F5F9;--it2:rgba(243,245,249,.66);--it3:rgba(243,245,249,.42);min-height:100vh;background:#05070d;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;gap:16px;font-family:var(--ff)}
+.ife-scr{position:relative;width:min(1280px,100%);aspect-ratio:16/9;max-height:calc(100vh - 96px);background:var(--ib);color:var(--it);border-radius:18px;overflow:hidden;display:grid;grid-template-columns:104px minmax(0,1fr);grid-template-rows:56px minmax(0,1fr);box-shadow:0 0 0 10px #161b27,0 30px 80px rgba(0,0,0,.6)}
+.ife .i{--grit-accent:var(--or)}
+.ife button{color:inherit}
+.ife-top{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;padding:0 20px;border-bottom:1px solid var(--il);background:rgba(10,20,38,.92);gap:12px}
+.ife-top .i-l,.ife-top .i-r{display:flex;align-items:center;gap:14px;min-width:0}
+.ife-top .lg-sym{filter:none}
+.ife-top .i-fn{font:800 15px "AeroK","SUIT";letter-spacing:.04em}
+.ife-top .i-rt{display:flex;align-items:center;gap:4px;font:700 13px "AeroK","SUIT";color:var(--it2)}
+.ife-top .i-pg{width:120px;height:4px;border-radius:4px;background:var(--il);overflow:hidden}.ife-top .i-pg i{display:block;height:100%;background:var(--or)}
+.ife-top .i-lf{font-size:12px;color:var(--it2);white-space:nowrap}
+.ife-top .i-st{display:flex;align-items:center;gap:4px;color:var(--it3)}.ife-top .i-st.on{color:#FFB347}
+.ife-top .i-st.i-lav em{font:700 10px var(--ff);font-style:normal;width:18px;height:18px;border-radius:4px;display:grid;place-items:center;background:rgba(10,143,91,.35);color:#9BE3C3}
+.ife-top .i-st.i-lav em.o{background:rgba(217,45,32,.35);color:#FFB4AC}
+.ife-top .i-clk{font:700 14px "AeroK","SUIT";color:var(--it2)}
+.ife-top .i-r button{height:34px;min-width:34px;padding:0 10px;border-radius:17px;display:flex;align-items:center;gap:6px;background:var(--il);font-size:12px;font-weight:600}
+.ife-top .i-r button.on{background:#FFB347;color:#1a1100}
+.ife-top .i-r button.i-call.on{background:var(--or);color:#fff;animation:ifeCall 1.4s infinite}
+@keyframes ifeCall{50%{box-shadow:0 0 0 6px rgba(255,106,19,.25)}}
+.ife-rail{display:flex;flex-direction:column;gap:2px;padding:10px 8px;border-right:1px solid var(--il);overflow:auto}
+.ife-rail button{display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 4px;border-radius:12px;font-size:11px;font-weight:600;color:var(--it2)}
+.ife-rail button .i{width:24px;height:24px}
+.ife-rail button.on{background:var(--ib3);color:#fff}.ife-rail button.on .i{color:var(--or)}
+.ife-rail .i-seat{margin-top:auto;text-align:center;padding:10px 0 4px;border-top:1px solid var(--il)}
+.ife-rail .i-seat small{display:block;font:700 8px "AeroK","SUIT";letter-spacing:.08em;color:var(--it3)}
+.ife-rail .i-seat b{display:block;font:800 22px/1.2 "AeroK","SUIT"}
+.ife-main{overflow:auto;padding:24px 28px;scrollbar-width:thin}
+.ife-main h1{font-size:26px;font-weight:800;letter-spacing:-.02em}
+.ife-main h2{font-size:17px;font-weight:700;margin:24px 0 12px}
+.ife .i-note{font-size:12px;color:var(--it3);margin-top:16px;line-height:1.6}
+.ife .i-sub{color:var(--it2);font-size:14px;margin-top:6px}
+.ife .i-hd{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.ife .i-hd>div:first-child{min-width:0}
+.ife .i-chips{display:flex;gap:6px;flex-wrap:wrap}
+.ife .i-chips button{height:32px;padding:0 14px;border-radius:16px;background:var(--il);font-size:13px;font-weight:600;color:var(--it2)}
+.ife .i-chips button.on{background:#fff;color:var(--ib)}
+/* home */
+.i-ih .i-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:20px;background:var(--ib2);border-radius:16px;padding:22px;align-items:center}
+.i-ih .i-hero small{font-size:12px;color:var(--it3);font-weight:600}
+.i-ih .i-hero h1{margin:6px 0 18px;font-size:24px}
+.i-ih .i-kp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.i-ih .i-kp small{display:block;font-size:11px;color:var(--it3)}
+.i-ih .i-kp b{font:800 20px "AeroK","SUIT"}.i-ih .i-kp sup{font-size:11px;color:var(--or)}
+.i-ih .i-mm{border-radius:12px;overflow:hidden;cursor:pointer;min-height:160px}
+.i-ih .i-tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}
+.i-ih .i-tiles button{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto;column-gap:12px;align-items:center;text-align:left;padding:16px;border-radius:14px;background:var(--ib2)}
+.i-ih .i-tiles .i{grid-row:1/3;color:var(--or)}
+.i-ih .i-tiles b{font-size:14px}.i-ih .i-tiles small{font-size:11px;color:var(--it3)}
+.ife .i-row{display:grid;grid-auto-flow:column;grid-auto-columns:150px;gap:12px;overflow-x:auto;padding-bottom:6px}
+.ife .i-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.i-ip{position:relative;aspect-ratio:2/3;border-radius:12px;padding:14px;text-align:left;display:flex;flex-direction:column;justify-content:flex-end;background:linear-gradient(165deg,color-mix(in srgb,var(--c) 70%,#fff 8%),color-mix(in srgb,var(--c) 85%,#000) 70%);overflow:hidden;transition:transform .15s}
+.i-ip:hover,.i-ip:focus-visible{transform:translateY(-3px)}
+.i-ip .i-c{position:absolute;top:12px;left:14px;font:800 9px "AeroK","SUIT";letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.75)}
+.i-ip b{font-size:15px;line-height:1.3;color:#fff}.i-ip em{font:600 11px "AeroK","SUIT";font-style:normal;color:rgba(255,255,255,.6);margin-top:4px}
+.i-ip .i-bar{position:absolute;left:0;right:0;bottom:0;height:4px;background:rgba(0,0,0,.35)}.i-ip .i-bar i{display:block;height:100%;background:var(--or)}
+/* overlays */
+.ife-ov{position:absolute;inset:0;z-index:20;display:grid;place-items:center;background:rgba(5,9,18,.72);backdrop-filter:blur(6px)}
+.ife-ov .i-bx{width:min(420px,86%);background:var(--ib2);border-radius:18px;padding:28px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px}
+.ife-ov .i-bx .i{color:var(--or);width:40px;height:40px}
+.ife-ov .i-bx b{font-size:18px}.ife-ov .i-bx p{font-size:13px;color:var(--it2);line-height:1.6}
+.ife-ov .i-bx button{margin-top:6px;height:40px;padding:0 28px;border-radius:20px;background:#fff;color:var(--ib)!important;font-weight:700}
+.ife-ov.i-pa{background:rgba(5,9,18,.9)}
+.ife .i-eq{display:flex;gap:3px;align-items:flex-end;height:18px}.ife .i-eq i{width:3px;background:var(--or);border-radius:2px;animation:ifeEq .9s infinite ease-in-out}
+.ife .i-eq i:nth-child(2){animation-delay:.15s}.ife .i-eq i:nth-child(3){animation-delay:.3s}.ife .i-eq i:nth-child(4){animation-delay:.45s}.ife .i-eq i:nth-child(5){animation-delay:.6s}
+@keyframes ifeEq{0%,100%{height:4px}50%{height:18px}}
+.ife-ov.i-dt{place-items:stretch;padding:28px}
+.ife-ov .i-sh{position:relative;display:grid;grid-template-columns:240px minmax(0,1fr);gap:28px;background:var(--ib2);border-radius:18px;padding:28px;overflow:auto}
+.ife-ov .i-sh .i-x{position:absolute;top:16px;right:16px;width:40px;height:40px;border-radius:50%;background:var(--il);display:grid;place-items:center}
+.ife-ov .i-art{aspect-ratio:2/3;border-radius:14px;background:linear-gradient(165deg,var(--c),color-mix(in srgb,var(--c) 70%,#000));padding:18px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px}
+.ife-ov .i-art span{font:800 10px "AeroK","SUIT";letter-spacing:.1em;color:rgba(255,255,255,.7)}.ife-ov .i-art b{font-size:20px;line-height:1.3}
+.ife-ov .i-bd h2{font-size:26px;font-weight:800;margin:0 48px 8px 0}
+.ife-ov .i-meta{font-size:13px;color:var(--it2);margin-top:4px}
+.ife-ov .i-pl{margin:18px 0 6px;height:44px;padding:0 24px;border-radius:22px;background:var(--or);color:#fff!important;font-weight:700;display:inline-flex;align-items:center;gap:8px}
+.ife-ov .i-bd h3{font-size:15px;margin:18px 0 8px}
+.ife-ov .i-eps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.ife-ov .i-eps button{width:100%;display:flex;align-items:center;gap:12px;padding:12px;border-radius:10px;background:var(--il);font-size:13px;text-align:left}
+.ife-ov .i-eps .num{font-weight:800;color:var(--it3);width:16px}.ife-ov .i-eps em{margin-left:auto;font-style:normal;color:var(--it3);font-size:12px}
+.ife-ov.i-pv{background:#000;place-items:stretch}
+.i-vp{display:grid;grid-template-rows:minmax(0,1fr) auto}
+.i-vp .i-scr{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:radial-gradient(circle at 50% 40%,color-mix(in srgb,var(--c) 70%,#000),#000 75%);position:relative}
+.i-vp .i-scr .i-lg{font:800 11px "AeroK","SUIT";letter-spacing:.14em;color:rgba(255,255,255,.55)}.i-vp .i-scr b{font-size:30px}.i-vp .i-scr small{color:rgba(255,255,255,.6)}
+.i-vp .i-sb{position:absolute;bottom:28px;left:0;right:0;text-align:center;font-size:15px;color:#fff;text-shadow:0 1px 3px #000}
+.i-vp .i-ctl{display:flex;align-items:center;gap:12px;padding:14px 20px;background:rgba(10,20,38,.96)}
+.i-vp .i-ctl button{height:38px;min-width:38px;border-radius:19px;background:var(--il);display:grid;place-items:center;font:700 12px "AeroK","SUIT";padding:0 8px}
+.i-vp .i-ctl .i-pp{background:#fff;color:#000!important;width:44px;height:44px}
+.i-vp .i-tm{font-size:12px;color:var(--it2)}
+.i-vp .i-sk{flex:1;height:6px;border-radius:3px;background:var(--il);cursor:pointer;overflow:hidden}.i-vp .i-sk i{display:block;height:100%;background:var(--or)}
+.i-vp label{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--it3)}
+.i-vp select{background:var(--ib3);color:var(--it);border:0;border-radius:8px;height:32px;padding:0 8px;font-size:12px}
+/* map */
+.i-imap{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:16px;height:100%}
+.i-imap .i-mp,.i-ih .i-mm{background:#0E2240}
+.i-imap .i-mp{border-radius:14px;overflow:hidden}
+.ife svg .i-sea{fill:#0E2240}.ife svg .i-gr{fill:none;stroke:rgba(255,255,255,.05)}.ife svg .i-ld{fill:#1D3557;stroke:#28466F;stroke-width:.5}
+.ife svg .i-rt{fill:none;stroke:rgba(255,255,255,.4);stroke-width:2;stroke-dasharray:5 6}.ife svg .i-dn{fill:none;stroke:var(--or);stroke-width:3;stroke-linecap:round}
+.ife svg .i-ap circle{fill:#fff}.ife svg .i-ap text{fill:#fff;font:700 15px var(--ff)}.ife svg .i-ap tspan{fill:rgba(255,255,255,.55);font-family:"AeroK","SUIT"}
+.ife svg .i-pl path{fill:#fff;stroke:var(--or);stroke-width:1.2}
+.ife svg{display:block;width:100%;height:100%}
+.i-imap aside{background:var(--ib2);border-radius:14px;padding:20px;overflow:auto}
+.i-imap aside h2{margin:0;display:flex;align-items:center;gap:6px;font:800 22px "AeroK","SUIT"}.i-imap aside>p{font-size:13px;color:var(--it2)}
+.i-imap dl{margin:16px 0 0;display:grid;gap:2px}
+.i-imap dl div{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-bottom:1px solid var(--il)}
+.i-imap dt{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--it2)}.i-imap dd{margin:0;font:800 15px "AeroK","SUIT"}
+/* music/games/meal/wifi/info */
+.i-mus{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.i-mus button{position:relative;text-align:left;padding:12px;border-radius:14px;background:var(--ib2);display:flex;flex-direction:column;gap:4px}
+.i-mus button.on{outline:2px solid var(--or)}
+.i-mus .i-art{aspect-ratio:1;border-radius:10px;display:grid;place-items:center;background:linear-gradient(140deg,hsl(var(--h) 45% 38%),hsl(calc(var(--h) + 40) 50% 20%));margin-bottom:6px}
+.i-mus b{font-size:14px}.i-mus small{font-size:11px;color:var(--it3)}.i-mus .i-eq{position:absolute;top:20px;right:20px}
+.i-gms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.i-gm{background:var(--ib2);border-radius:14px;padding:20px}.i-gm h3{font-size:16px;margin-bottom:14px}
+.i-qq{font-size:18px;font-weight:700;min-height:54px}
+.i-qo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.i-qo button{height:52px;border-radius:12px;background:var(--il);font:800 18px "AeroK","SUIT"}
+.i-qo button.ok{background:#0A8F5B}.i-qo button.no{background:#B42318}
+.i-qs{font-size:12px;color:var(--it3);margin-top:12px}
+.i-pz{display:grid;grid-template-columns:repeat(4,52px);gap:6px}
+.i-pz button{height:52px;border-radius:10px;background:var(--ib3);font:800 18px "AeroK","SUIT"}.i-pz button.e{background:transparent}
+.i-ml{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.i-ml.i-one{grid-template-columns:minmax(0,560px)}
+.i-ml figure{margin:0;background:var(--ib2);border-radius:14px;overflow:hidden;outline:2px solid transparent}
+.i-ml figure.on{outline-color:var(--or)}
+.i-ml img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.i-ml figcaption{padding:16px;display:flex;flex-direction:column;gap:6px}
+.i-ml .i-k{font:800 10px "AeroK","SUIT";letter-spacing:.1em;color:var(--or)}.i-ml b{font-size:16px}.i-ml p{font-size:13px;color:var(--it2);line-height:1.6}.i-ml small{font-size:12px;color:var(--it3)}
+.i-ml figcaption button{align-self:flex-start;margin-top:6px;height:38px;padding:0 18px;border-radius:19px;background:#fff;color:var(--ib)!important;font-weight:700;font-size:13px}
+.i-ml figure.on figcaption button{background:var(--or);color:#fff!important}
+.i-dr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.i-dr button{display:flex;align-items:center;gap:10px;padding:14px;border-radius:12px;background:var(--ib2);font-size:13px;font-weight:600}
+.i-wf{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:20px;align-items:start}
+.i-wf ol{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.i-wf li{display:grid;grid-template-columns:32px minmax(0,1fr);column-gap:12px;background:var(--ib2);border-radius:14px;padding:16px}
+.i-wf li .num{grid-row:1/3;width:32px;height:32px;border-radius:50%;background:var(--or);display:grid;place-items:center;font-weight:800}
+.i-wf li p{font-size:13px;color:var(--it2)}
+.i-qrb{background:#fff;border-radius:14px;padding:16px;text-align:center}.i-qrb small{display:block;margin-top:8px;font-size:11px;color:#4B5563}#wq svg{width:100%;height:auto}
+.i-inf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.i-inf .i-c{background:var(--ib2);border-radius:14px;padding:18px}.i-inf h3{display:flex;align-items:center;gap:8px;font-size:15px;margin-bottom:8px}.i-inf h3 .i{color:var(--or)}.i-inf p{font-size:13px;color:var(--it2);line-height:1.65}
+.ife.dark .ife-scr::after{content:"";position:absolute;inset:0;background:#000;z-index:30}
+.ife.dark .ife-scr::before{content:"화면을 누르면 켜집니다";position:absolute;z-index:31;left:0;right:0;bottom:24px;text-align:center;color:rgba(255,255,255,.25);font-size:12px}
+.ife[lang=en].dark .ife-scr::before{content:"Tap to wake the screen"}
+.ife-demo{width:min(1280px,100%);color:#aab2c5;font-size:12px}
+.ife-demo summary{cursor:pointer;display:inline-flex;align-items:center;gap:6px;list-style:none}
+.ife-demo>div{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:10px;padding:14px;border-radius:12px;background:#0d1220}
+.ife-demo label{display:flex;align-items:center;gap:6px}
+.ife-demo select,.ife-demo input:not([type=range]){background:#161b27;color:#fff;border:1px solid #2a3142;border-radius:6px;height:28px;padding:0 6px;width:auto}
+.ife-demo input[name],.ife-demo #dS{width:60px}
+.ife-demo .b{display:flex;gap:6px}.ife-demo button{height:28px;padding:0 10px;border-radius:6px;background:#161b27;border:1px solid #2a3142;color:#fff}
+.ife-demo p{width:100%;color:#6b7280}
+@media (max-width:860px){
+ .ife{padding:0;justify-content:flex-start}
+ .ife-scr{aspect-ratio:auto;height:100vh;max-height:none;border-radius:0;box-shadow:none;grid-template-columns:1fr;grid-template-rows:52px minmax(0,1fr) 64px}
+ .ife-rail{grid-row:3;flex-direction:row;border:0;border-top:1px solid var(--il);padding:4px;overflow-x:auto}
+ .ife-rail button{flex:1 0 auto;padding:6px 8px;font-size:10px}.ife-rail .i-seat{display:none}
+ .ife-main{grid-row:2;padding:18px 16px}
+ .ife-top{padding:0 12px}.ife-top .i-rt,.ife-top .i-pg,.ife-top .i-lf,.ife-top .i-clk,.ife-top .i-st.i-lav,.ife-top .i-r button span{display:none}
+ .i-ih .i-hero,.i-imap,.i-wf,.ife-ov .i-sh{grid-template-columns:1fr}.i-imap .i-mp{height:300px}
+ .i-ih .i-tiles,.i-mus,.i-dr{grid-template-columns:repeat(2,minmax(0,1fr))}.i-gms,.i-ml,.i-inf,.ife-ov .i-eps{grid-template-columns:1fr}
+ .ife-ov .i-sh .i-art{display:none}.i-vp .i-ctl{flex-wrap:wrap}.i-vp label{display:none}
+ .ife-demo{padding:12px}
+}
+.ife-ov[hidden]{display:none!important}
+.ife-top .i-wm{font:800 14px "AeroK","SUIT";letter-spacing:.08em;margin-left:-6px;margin-right:6px}
+.ife-top .i-l>*,.ife-top .i-r>*{flex:none;white-space:nowrap}
+.ife-top .i-l .i-pg{flex:0 1 120px}
+.ife-top .lg-sym{height:24px;width:auto}
+.i-ctl button{flex:none!important}
+.i-row{grid-auto-columns:220px!important}.i-row .i-ip{aspect-ratio:16/10}
+.i-eps em{white-space:nowrap}
