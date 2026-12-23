@@ -53,16 +53,16 @@ const refundFee=k=>({LS:0,LC:80000,PC:50000,LF:20000,PF:0}[k]);
 const bagUnit=sh=>sh?20000:35000;
 
 // seats
-const PCOL=['A','C',null,'D','E','F',null,'H','K'];
-const LCOL=['A','C',null,'D','E','F','G',null,'H','K'];
+const PCOL=['A','B',null,'C','D','E',null,'F','G'];
+const LCOL=['A','B',null,'C','D','E','F',null,'G','H'];
 const PROWS=[1,2,3,4,5,6,7,8],LROWS=[];for(let r=21;r<=53;r++)LROWS.push(r);
 const EXIT=[38],FRONT=[21,22,23,24,25];
-const seatExists=(r,c)=>!(r>=50&&(c==='A'||c==='K'));
+const seatExists=(r,c)=>!(r>=50&&(c==='A'||c==='H'));
 const isTaken=(f,date,s)=>rnd(f+date+s)<.34;
 function seatPrice(seat,k,sh){const r=parseInt(seat);if(r<10||k==='LF')return 0;const ex=EXIT.includes(r),fr=FRONT.includes(r);if(k==='LC'&&!ex&&!fr)return 0;if(k==='LC')return ex?(sh?35000:70000):(sh?10000:25000);return ex?(sh?45000:90000):fr?(sh?25000:55000):(sh?15000:35000)}
 const zoneOf=(seat,assist)=>assist?0:parseInt(seat)<10?1:parseInt(seat)>=38?2:3;
 const ZONE={0:['ZONE 0','#0E9F8E'],1:['ZONE 1','#B8892B'],2:['ZONE 2','#3E8ED0'],3:['ZONE 3','#13306B']};
-const seatKind=s=>{const c=s.slice(-1);return ['A','K'].includes(c)?'창가':['C','D','G','H'].includes(c)?'통로':'가운데'};
+const seatKind=s=>{const c=s.slice(-1),P=parseInt(s)<10;return (P?['A','G']:['A','H']).includes(c)?'창가':(P?['B','C','E','F']:['B','C','F','G']).includes(c)?'통로':'가운데'};
 
 // time
 function tzOf(c,date){let t=AP[c].tz;if(AP[c].us&&date>='2027-03-14'&&date<'2027-11-07')t+=1;if(c==='LHR'&&date>='2027-03-28'&&date<'2027-10-31')t+=1;return t}

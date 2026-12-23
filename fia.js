@@ -5,12 +5,12 @@ const FIA_ROLE={
  lt:['그릿 라이트','GRIT LITE','グリット ライト','กริท ไลท์'],
  bd:['수하물 위탁 전용','Baggage Drop','手荷物お預け専用','จุดฝากสัมภาระ'],
  us:['미주 노선 서류 확인','U.S. Document Check','米国路線 書類確認','ตรวจเอกสารเส้นทางสหรัฐฯ'],
- as:['도움이 필요한 손님','Special Assistance','お手伝いが必要なお客様','ช่วยเหลือพิเศษ'],
+ as:['도움이 필요한 고객','Special Assistance','お手伝いが必要なお客様','ช่วยเหลือพิเศษ'],
 };
 const FIA_ROLE_SUB={
- pr:['프리미엄 손님 · 우선 수속','Premium passengers · Priority','プレミアムのお客様 · 優先','ผู้โดยสารพรีเมียม · ลำดับแรก'],
- lt:['라이트 손님','Lite passengers','ライトのお客様','ผู้โดยสารไลท์'],
- bd:['온라인 체크인을 마친 손님','Online check-in completed','オンラインチェックイン済みのお客様','เช็คอินออนไลน์แล้ว'],
+ pr:['프리미엄 고객 · 우선 수속','Premium passengers · Priority','プレミアムのお客様 · 優先','ผู้โดยสารพรีเมียม · ลำดับแรก'],
+ lt:['라이트 고객','Lite passengers','ライトのお客様','ผู้โดยสารไลท์'],
+ bd:['온라인 체크인을 마친 고객','Online check-in completed','オンラインチェックイン済みのお客様','เช็คอินออนไลน์แล้ว'],
  us:['ESTA · 여권 확인 후 탑승권 발급','ESTA & passport check before boarding pass','ESTA・旅券確認後に搭乗券発行','ตรวจ ESTA และหนังสือเดินทาง'],
  as:['휠체어 · 유아 동반 · 혼자 여행하는 어린이','Wheelchair · Infants · Unaccompanied minors','車いす · 乳幼児連れ · お子様のひとり旅','รถเข็น · เด็กเล็ก · เด็กเดินทางคนเดียว'],
 };

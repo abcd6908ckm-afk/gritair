@@ -2,8 +2,8 @@
 function route(){
   const h=location.hash.slice(1)||'/';const [path,q]=h.split('?');const p=path.split('/').filter(Boolean);const k=p[0]||'';
   if(k==='book'&&!p[1]){WT='book';location.replace('#/');setTimeout(()=>{const c=$('#bwc');c&&c.scrollIntoView({behavior:'smooth',block:'center'})},250);return}
-  D=store.get('draft',null);clearTimeout(heroT);clearInterval(typeof fidsT!=='undefined'?fidsT:0);clearInterval(typeof fiaT!=='undefined'?fiaT:0);document.body.classList.remove('fids-on');
-  if(k===''&&q){const t=new URLSearchParams(q).get('trip');if(t){S.trip=t;norm();WT='book'}}
+  D=store.get('draft',null);if(window.__wl){window.__wl.release().catch(()=>{});window.__wl=null}clearTimeout(heroT);clearInterval(typeof fidsT!=='undefined'?fidsT:0);clearInterval(typeof fiaT!=='undefined'?fiaT:0);document.body.classList.remove('fids-on');
+  if(k===''&&q){const t=new URLSearchParams(q).get('trip');if(['rt','ow','mc'].includes(t)){S.trip=t;norm();WT='book';setTimeout(()=>{const c=$('#bwc');c&&c.scrollIntoView({behavior:'smooth',block:'center'})},300)}else if(t)history.replaceState(null,'','#/')}
   const R={
    '':[renderHome,bindHome],
    book:p[1]==='flights'?[()=>vFlights(p[2]),()=>bFlights(p[2])]:p[1]==='pax'?[vPax,bPax]:p[1]==='extras'?[vExtras,bExtras]:p[1]==='seats'?[vSeats,bSeats]:p[1]==='pay'?[vPay,bPay]:p[1]==='done'?[()=>vDone(p[2]),()=>bDone(p[2])]:[redirectHome,()=>{}],
